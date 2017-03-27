@@ -10,8 +10,8 @@
 4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?  
 it can be called instantly doesn't need to instantiate.
 
-5. Why can’t you access “non-static variables” in the “static” context?
-
+5. Why can’t you access “non-static variables” in the “static” context?   
+it can't be used because it is fixed when we created static contex. 
 
 6. What is a constructor? What does a “default constructor” look like?  
 constructor have a same name with the class and no need to have a return type and it will be called when an ob: 
@@ -20,8 +20,8 @@ public circle{
 
 }
 
-7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?
-
+7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?  
+first one is create a new method and the second one is only  create the variable
 
 8. What is the difference between the “==” operator and the “equals” method?    
 the equals look at object but == look at where the object is created
